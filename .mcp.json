@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "obchod": {
+      "type": "http",
+      "url": "https://obchod.ai/mcp/account",
+      "oauth": {
+        "clientId": "obchod-claude-code",
+        "callbackPort": 8765,
+        "scopes": "listings:read listings:write listings:publish listings:delete media:write profile:read profile:write webhooks:manage favorites:read favorites:write alerts:read alerts:write offers:read offers:write activity:read photo:assist public:write"
+      }
+    }
+  }
+}

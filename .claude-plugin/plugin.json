@@ -1,0 +1,10 @@
+{
+  "name": "obchod-marketplace",
+  "version": "1.0.0",
+  "license": "UNLICENSED",
+  "description": "Search Obchod.ai, manage favorites and offers, create and publish approved listings, and handle inventory and media.",
+  "author": { "name": "Obchod.ai", "url": "https://obchod.ai" },
+  "homepage": "https://obchod.ai/agents",
+  "privacyPolicyUrl": "https://obchod.ai/pravidla",
+  "mcpServers": "./.mcp.json"
+}
