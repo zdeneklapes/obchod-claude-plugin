@@ -1,6 +1,7 @@
 {
   "name": "obchod-marketplace",
-  "version": "1.0.1",
+  "version": "1.0.2",
+  "icon": "./.claude-plugin/icon.png",
   "license": "UNLICENSED",
   "description": "Search Obchod.ai, manage favorites and offers, create and publish approved listings, and handle inventory and media.",
   "author": { "name": "Obchod.ai", "url": "https://obchod.ai" },
